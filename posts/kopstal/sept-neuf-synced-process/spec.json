@@ -1,0 +1,17 @@
+{
+  "type": "reel",
+  "work": "sept-neuf",
+  "videos": [
+    "reel.mp4"
+  ],
+  "duration": 31,
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "cover_frame_seconds": 18.4,
+  "loop": {
+    "reverse_seconds": 1,
+    "forward_seconds": 30
+  },
+  "audio": "quiet studio ambience and synchronized wet-brush Foley"
+}
