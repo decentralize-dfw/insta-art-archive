@@ -1,0 +1,64 @@
+{
+  "type": "reel",
+  "work": "amor-cathedra",
+  "collections": [
+    "editoryel"
+  ],
+  "videos": [
+    "reel.mp4"
+  ],
+  "width": 832,
+  "height": 1104,
+  "duration": 19.083333333333332,
+  "fps": 24,
+  "audio": true,
+  "slides": [
+    {
+      "src": "posts/milan/amor-cathedra-light-study/01.png",
+      "width": 4416,
+      "height": 5888
+    },
+    {
+      "src": "posts/milan/amor-cathedra-light-study/02.png",
+      "width": 4416,
+      "height": 5888
+    }
+  ],
+  "assetAlt": {
+    "reel.mp4": "A fixed view of a digitally composed interior with Yiğit Özen’s amor cathedra above a silver daybed. The painting has overlapping lavender and pink forms, two large eyes and blue and gold passages. A metallic curtain gathers to the left, revealing a leafy garden through floor-to-ceiling glass. Daylight and its reflections brighten the wall and concrete floor. The view holds, then the curtain closes and the room dims. Birdsong grows clearer as the curtain opens and recedes as it closes.",
+    "01.png": "Daylight view of a digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. Lavender and pink forms, two large eyes and blue and gold paint fill the sheet. The silver curtain is gathered on the left of a tall window. Through the glass are trees, shrubs and a gravel path, with soft green reflections on the interior floor.",
+    "02.png": "Dim view of the same digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. The painting shows lavender and pink forms with two large eyes against blue, black and gold. The silver curtain fully covers the window on the right, and the wall and floor are darker.",
+    "cover.png": "White 3:4 profile cover. The installation view occupies 60 percent of the visible width at the upper left. Daylight view of a digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. Lavender and pink forms, two large eyes and blue and gold paint fill the sheet. The silver curtain is gathered on the left of a tall window. Through the glass are trees, shrubs and a gravel path, with soft green reflections on the interior floor.",
+    "cover-grid.png": "White 3:4 profile cover. The installation view occupies 60 percent of the visible width at the upper left. Daylight view of a digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. Lavender and pink forms, two large eyes and blue and gold paint fill the sheet. The silver curtain is gathered on the left of a tall window. Through the glass are trees, shrubs and a gravel path, with soft green reflections on the interior floor.",
+    "cover-reel.png": "White vertical Reel cover. The installation view occupies 60 percent of the visible width at the upper left. Daylight view of a digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. Lavender and pink forms, two large eyes and blue and gold paint fill the sheet. The silver curtain is gathered on the left of a tall window. Through the glass are trees, shrubs and a gravel path, with soft green reflections on the interior floor.",
+    "cover-closed-grid.png": "White 3:4 profile cover. The installation view occupies 60 percent of the visible width at the upper left. Dim view of the same digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. The painting shows lavender and pink forms with two large eyes against blue, black and gold. The silver curtain fully covers the window on the right, and the wall and floor are darker.",
+    "cover-closed-reel.png": "White vertical Reel cover. The installation view occupies 60 percent of the visible width at the upper left. Dim view of the same digitally composed interior. Yiğit Özen’s amor cathedra hangs above a silver quilted daybed. The painting shows lavender and pink forms with two large eyes against blue, black and gold. The silver curtain fully covers the window on the right, and the wall and floor are darker."
+  },
+  "attachments": [
+    {
+      "file": "cover-grid.png",
+      "label": "Aydınlık profil kapağı · 3:4 PNG"
+    },
+    {
+      "file": "cover-closed-grid.png",
+      "label": "Kapalı perde profil kapağı · 3:4 PNG"
+    },
+    {
+      "file": "cover-closed-reel.png",
+      "label": "Kapalı perde Reel kapağı · 9:16 PNG"
+    }
+  ],
+  "coverLayout": {
+    "background": "white",
+    "placement": "top-left",
+    "margin": 0.1,
+    "fitBox": null,
+    "visibleProfilePixels": [
+      2160,
+      2880
+    ],
+    "imageWidthFraction": 0.6
+  },
+  "sourceResolutionPreserved": true,
+  "scheduled": false
+}
