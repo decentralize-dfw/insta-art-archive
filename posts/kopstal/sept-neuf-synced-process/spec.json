@@ -13,5 +13,21 @@
     "reverse_seconds": 1,
     "forward_seconds": 30
   },
-  "audio": "quiet studio ambience and synchronized wet-brush Foley"
+  "audio": "quiet studio ambience and synchronized wet-brush Foley",
+  "coverLayout": {
+    "background": "white",
+    "placement": "top-left",
+    "margin": 0.1,
+    "imageWidthFraction": 0.6,
+    "visibleProfilePixels": [
+      1080,
+      1440
+    ],
+    "sourceCrop": [
+      0,
+      58,
+      720,
+      1018
+    ]
+  }
 }
